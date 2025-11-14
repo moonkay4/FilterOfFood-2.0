@@ -1,0 +1,145 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*Variáveis*/
+:root {
+    --cor-Fundo: #c4b6a3;
+    --cor-Body: #e0cfb8;    
+    --cor-texto: #1c1c1c;
+}
+
+/*Cabeçalho*/
+header{
+    background-color: var(--cor-Fundo);
+    border: solid var(--cor-texto);
+}
+
+header h1{
+    text-align: center;
+    font-size: 140px;
+    text-shadow: 3px 3px 3px whitesmoke;
+}
+
+.Menu {
+    width: 130px;
+    height: 100px;
+}
+
+/*Body*/
+main h1{
+    font-size: 50px;
+    text-align: center;
+    text-shadow: 3px 3px 3px whitesmoke;
+    border: solid var(--cor-texto);
+    border-radius: 15px;
+}
+
+body {
+    background: var(--cor-Body);
+    color: var(--cor-texto);
+    width: 100vw;
+}
+
+/*Barra de pesquisa*/
+.barra-pesquisa {
+    display: flex;
+    justify-content: center;
+}
+
+#Buscar {
+    padding: 10px;
+    font-size: 20px;
+    margin-top: 70px;
+    width: 400px;
+    height: 50px;
+    border-radius: 30px;
+    background-color:  rgb(255, 255, 255, 0.781);
+}
+
+/*Cards*/
+article img {
+    width: 400px;
+    height: 400px;
+    border: solid var(--cor-texto);
+    border-radius: 10px;
+    margin: 50px;
+    transition: ease 1s;
+}
+
+article {
+    display: flex;
+    flex-wrap: wrap ;
+    justify-content: center;
+}
+
+article p {
+    text-align: center;
+    font-size: 60px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--cor-texto);
+}
+
+article img:hover {
+    transform: scale(1.10);
+    border-color: var(--cor-texto);
+    box-shadow: 5px 5px 5px var(--cor-texto);
+}
+
+/*Rodapé*/
+footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    background-color: var(--cor-Fundo);
+    border: solid black 3px;
+    margin-top: 50px;
+}
+
+footer h2 {
+    font-size: 30px;
+}
+
+footer img {
+    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+}
+
+footer a {
+    font-size: 30px;
+}
+
+.LeftFooter {
+    flex-direction: column;
+    text-align: left;
+    font-size: 50px;
+    margin: 5px;
+}
+
+.LeftFooter div {
+    margin-top: 25px;
+}
+
+.CenterFooter {
+    flex-direction: column;
+    text-align: center;
+    font-size: 30px;
+}
+
+.CenterFooter div {
+    margin: 25px 0 0 25px;
+}
+
+.RightFooter {
+    margin-right: 40px;
+}
+
+
+
+
+
